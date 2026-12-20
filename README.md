@@ -1,24 +1,32 @@
 # Arnav Mana
 
-ML research on sleep-EEG foundation models, AI agents for science, and clinical machine learning.
+I study how machine learning models perform when they move from one hospital to another. My [sleep EEG work](https://github.com/random-guy-05/sleep-eeg-interface-search) asks a concrete question. If we choose four features from 539 using recordings from two hospitals, how well do those features predict outcomes at a third?
 
-## Papers
+[OpenReview](https://openreview.net/profile?id=~Arnav_Mana1) · [Research papers](#research-papers) · [Software](#software)
 
-NeurIPS 2026 workshops:
+## Research projects
+
+| Project | Where to start |
+| --- | --- |
+| [Sleep EEG](https://github.com/random-guy-05/sleep-eeg-interface-search) | Compare feature selection across three hospitals or [check the reported results](https://github.com/random-guy-05/sleep-eeg-interface-search#check-the-released-results). |
+| [Unfinished](https://github.com/random-guy-05/unfinished) | [Browse 2,951 grant reviews](https://random-guy-05.github.io/unfinished/#grants) or see [which cells express NLRP3 in human heart tissue](https://random-guy-05.github.io/unfinished/#summary). |
+| [VEC Toolkit](https://github.com/random-guy-05/vec-toolkit) | Check predictions, compare scores and explore single-cell methods with synthetic data from the [Open Methods Kit](https://github.com/random-guy-05/vec-toolkit/tree/main/methods-kit). |
+
+## Research papers
+
+### NeurIPS 2026 workshops
 
 - **Ten Queries Beat Five Hundred: Closed-Loop Agentic Search for Transportable Sleep-EEG Interfaces.** First author, AgenticLS (spotlight). [Paper](https://openreview.net/forum?id=TnaOCF6hL3) · [Code](https://github.com/random-guy-05/sleep-eeg-interface-search/tree/main/agentic_search)
 - **When Probe Rankings Don't Transfer: The Probe Selection Tax in Sleep-EEG Foundation Models.** First author, FMTS.
 - **Tools, Not Talk: The Knowledge Ceiling of Biology Agents.** Coauthor, AgenticLS. [Paper](https://openreview.net/forum?id=OYOqHhQog0) · [Code](https://github.com/i-habib/tools-not-talk)
 
-Journal:
+### Under review
 
-- **Language-Model Feature Selection for a Sleep-EEG Foundation Model: A Multihospital Comparison.** First author, TMLR (under review). [Paper](https://openreview.net/forum?id=fXZK2tPTNd) · [Code](https://github.com/random-guy-05/sleep-eeg-interface-search)
+- **Language-Model Feature Selection for a Sleep-EEG Foundation Model: A Multihospital Comparison.** First author, TMLR. [Paper](https://openreview.net/forum?id=fXZK2tPTNd) · [Code](https://github.com/random-guy-05/sleep-eeg-interface-search)
 
-## Other code
+## Software
 
-- [vec-toolkit](https://github.com/random-guy-05/vec-toolkit): 38 community tools, guides and browser apps for the Virtual Embryo Challenge, from submission checks to HPC job templates
-- [PhysioGraph](https://github.com/random-guy-05/PhysioGraph): leakage-safe test of SpO2 instability as an early warning of cardiogenic decompensation in ICU patients (MIMIC, eICU)
-- [LocalLink](https://github.com/random-guy-05/LocalLink): native macOS remote desktop over Tailscale, with its own hardware video, audio and input pipeline
-- [mail-tracker](https://github.com/random-guy-05/mail-tracker): self-hosted open and click tracking for Gmail
-
-[OpenReview](https://openreview.net/profile?id=~Arnav_Mana1)
+- [96well](https://github.com/random-guy-05/lab-inventory) manages freezer maps, lab notebooks and equipment bookings. [Try the demo](https://96well.xyz/?demo=1).
+- [ImageStudio Alignment](https://github.com/random-guy-05/image-studio-alignment) matches outlines to a grid of dots and reports missed targets.
+- [LocalLink](https://github.com/random-guy-05/LocalLink) streams video, audio and input between Macs over Tailscale.
+- [Oh My OpenAI](https://github.com/random-guy-05/oh-my-openai) is an independent macOS launcher for running Codex alongside a separate desktop installation.
