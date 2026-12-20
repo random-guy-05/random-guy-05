@@ -1,6 +1,6 @@
 # Arnav Mana
 
-I study how machine learning models perform when they move from one hospital to another. My [sleep EEG work](https://github.com/random-guy-05/sleep-eeg-interface-search) asks a concrete question. If we choose four features from 539 using recordings from two hospitals, how well do those features predict outcomes at a third?
+I study how well clinical models work across hospitals. In my [sleep EEG study](https://github.com/random-guy-05/sleep-eeg-interface-search), we chose four of 539 features using recordings from two hospitals and tested them at a third. We compared methods that could see prediction scores with a language model that chose features using only their names and categories.
 
 [OpenReview](https://openreview.net/profile?id=~Arnav_Mana1) · [Research papers](#research-papers) · [Software](#software)
 
@@ -8,7 +8,7 @@ I study how machine learning models perform when they move from one hospital to 
 
 | Project | Where to start |
 | --- | --- |
-| [Sleep EEG](https://github.com/random-guy-05/sleep-eeg-interface-search) | Compare feature selection across three hospitals or [check the reported results](https://github.com/random-guy-05/sleep-eeg-interface-search#check-the-released-results). |
+| [Sleep EEG](https://github.com/random-guy-05/sleep-eeg-interface-search) | [Verify the paper downloads](https://github.com/random-guy-05/sleep-eeg-interface-search#verify-the-paper-downloads) or [check the reported results](https://github.com/random-guy-05/sleep-eeg-interface-search#check-the-released-results). |
 | [Unfinished](https://github.com/random-guy-05/unfinished) | [Browse 2,951 grant reviews](https://random-guy-05.github.io/unfinished/#grants) or see [which cells express NLRP3 in human heart tissue](https://random-guy-05.github.io/unfinished/#summary). |
 | [VEC Toolkit](https://github.com/random-guy-05/vec-toolkit) | Check predictions, compare scores and explore single-cell methods with synthetic data from the [Open Methods Kit](https://github.com/random-guy-05/vec-toolkit/tree/main/methods-kit). |
 
