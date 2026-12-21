@@ -4,7 +4,12 @@ I work on clinical machine learning and computational biology. I’m especially 
 
 In our [sleep EEG study](https://github.com/random-guy-05/sleep-eeg-interface-search), we gave a language model the names and categories of 539 features and asked it to pick four. We then tested how well those four features worked across three hospitals and whether showing the model performance scores helped it choose better.
 
-[OpenReview](https://openreview.net/profile?id=~Arnav_Mana1) · [Research papers](#research-papers) · [Software](#software)
+[Code examples](#code-examples) · [OpenReview](https://openreview.net/profile?id=~Arnav_Mana1) · [Research papers](#research-papers) · [Software](#software)
+
+## Code examples
+
+- **Python** · In the sleep EEG study, both the participants and the feature selection runs can vary. The [bootstrap implementation](https://github.com/random-guy-05/sleep-eeg-interface-search/blob/main/agentic_search/ieee_access_revision/scripts/joint_uncertainty.py#L30) accounts for both. The [tests](https://github.com/random-guy-05/sleep-eeg-interface-search/blob/main/agentic_search/ieee_access_revision/tests/test_joint_uncertainty.py) show why paired runs need to stay together.
+- **R** · Two gene panels can contain the same genes in a different order. The [H5AD inspection script](https://github.com/random-guy-05/vec-toolkit/blob/main/guides/r-data-tour/scripts/inspect_h5ad.R) checks both membership and order. The [R walkthrough](https://github.com/random-guy-05/vec-toolkit/tree/main/guides/r-data-tour) covers setup and interpretation.
 
 ## Research projects
 
