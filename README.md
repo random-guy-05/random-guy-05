@@ -1,16 +1,16 @@
 # Arnav Mana
 
-I study how well clinical models work across hospitals. In my [sleep EEG study](https://github.com/random-guy-05/sleep-eeg-interface-search), we chose four of 539 features using recordings from two hospitals and tested them at a third. We compared methods that could see prediction scores with a language model that chose features using only their names and categories.
+I work on clinical machine learning and computational biology. I’m especially interested in what happens when a model trained at one hospital sees patients at another.
+
+In our [sleep EEG study](https://github.com/random-guy-05/sleep-eeg-interface-search), we gave a language model the names and categories of 539 features and asked it to pick four. We then tested how well those four features worked across three hospitals and whether showing the model performance scores helped it choose better.
 
 [OpenReview](https://openreview.net/profile?id=~Arnav_Mana1) · [Research papers](#research-papers) · [Software](#software)
 
 ## Research projects
 
-| Project | Where to start |
-| --- | --- |
-| [Sleep EEG](https://github.com/random-guy-05/sleep-eeg-interface-search) | [Verify the paper downloads](https://github.com/random-guy-05/sleep-eeg-interface-search#verify-the-paper-downloads) or [check the reported results](https://github.com/random-guy-05/sleep-eeg-interface-search#check-the-released-results). |
-| [Unfinished](https://github.com/random-guy-05/unfinished) | [Browse 2,951 grant reviews](https://random-guy-05.github.io/unfinished/#grants) or see [which cells express NLRP3 in human heart tissue](https://random-guy-05.github.io/unfinished/#summary). |
-| [VEC Toolkit](https://github.com/random-guy-05/vec-toolkit) | Check predictions, compare scores and explore single-cell methods with synthetic data from the [Open Methods Kit](https://github.com/random-guy-05/vec-toolkit/tree/main/methods-kit). |
+- **[Sleep EEG](https://github.com/random-guy-05/sleep-eeg-interface-search)** — [Verify the paper downloads](https://github.com/random-guy-05/sleep-eeg-interface-search#verify-the-paper-downloads) or [check the reported results](https://github.com/random-guy-05/sleep-eeg-interface-search#check-the-released-results).
+- **[Unfinished](https://github.com/random-guy-05/unfinished)** — [Browse 2,951 grant reviews](https://random-guy-05.github.io/unfinished/#grants) or see [which cells express NLRP3 in human heart tissue](https://random-guy-05.github.io/unfinished/#summary).
+- **[VEC Toolkit](https://github.com/random-guy-05/vec-toolkit)** — Check predictions, compare scores and explore single-cell methods with synthetic data from the [Open Methods Kit](https://github.com/random-guy-05/vec-toolkit/tree/main/methods-kit).
 
 ## Research papers
 
